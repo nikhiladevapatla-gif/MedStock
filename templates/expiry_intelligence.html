@@ -1,0 +1,122 @@
+
+{% extends "base.html" %}
+
+{% block title %}Expiry Intelligence | MedStock{% endblock %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h2 class="fw-bold">Expiry Risk Intelligence</h2>
+        <p class="text-muted mb-0">
+            Identify products that may remain unsold before expiry.
+        </p>
+    </div>
+</div>
+
+<div class="alert alert-info">
+    <strong>How it works:</strong>
+    MedStock estimates daily consumption using stock-out transactions
+    from the last 90 days. It estimates how much stock may remain
+    at expiry. These are rule-based estimates, not guaranteed predictions.
+</div>
+
+<h5 class="fw-bold mb-3">Risk Overview</h5>
+
+<div class="row g-3 mb-4">
+    {% for risk, count in risk_summary.items() %}
+    <div class="col-md-3 col-sm-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <p class="text-muted mb-1">{{ risk }}</p>
+                <h3 class="fw-bold mb-0">{{ count }}</h3>
+                <small class="text-muted">Products</small>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h5 class="fw-bold mb-3">Product-wise Expiry Risk Analysis</h5>
+
+        {% if predictions %}
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Product</th>
+                        <th>Batch</th>
+                        <th>Stock</th>
+                        <th>Days to Expiry</th>
+                        <th>Daily Consumption</th>
+                        <th>Expected Leftover</th>
+                        <th>Risk %</th>
+                        <th>Risk Level</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for item in predictions %}
+                    {% set medicine = item.medicine %}
+                    {% set p = item.prediction %}
+
+                    <tr>
+                        <td>
+                            <strong>{{ medicine.name }}</strong><br>
+                            <small class="text-muted">{{ medicine.category }}</small>
+                        </td>
+
+                        <td>{{ medicine.batch_number }}</td>
+
+                        <td>{{ medicine.quantity }}</td>
+
+                        <td>
+                            {% if p.days_to_expiry < 0 %}
+                                Expired
+                            {% else %}
+                                {{ p.days_to_expiry }} days
+                            {% endif %}
+                        </td>
+
+                        <td>{{ "%.2f"|format(p.daily_consumption) }}</td>
+
+                        <td>{{ "%.0f"|format(p.expected_leftover) }}</td>
+
+                        <td>{{ "%.1f"|format(p.risk_percentage) }}%</td>
+
+                        <td>
+                            {% if p.risk == "Critical" or p.risk == "Expired" %}
+                                <span class="badge bg-danger">{{ p.risk }}</span>
+                            {% elif p.risk == "High" %}
+                                <span class="badge bg-warning text-dark">{{ p.risk }}</span>
+                            {% elif p.risk == "Medium" %}
+                                <span class="badge bg-info text-dark">{{ p.risk }}</span>
+                            {% elif p.risk == "Low" %}
+                                <span class="badge bg-success">{{ p.risk }}</span>
+                            {% elif p.risk == "No Stock" %}
+                                <span class="badge bg-secondary">{{ p.risk }}</span>
+                            {% else %}
+                                <span class="badge bg-dark">{{ p.risk }}</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="8" class="text-muted small pt-0">
+                            <strong>Analysis:</strong> {{ p.explanation }}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        {% else %}
+        <p class="text-muted mb-0">No products are available for analysis.</p>
+        {% endif %}
+    </div>
+</div>
+
+{% endblock %}

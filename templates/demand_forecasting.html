@@ -1,0 +1,243 @@
+
+{% extends "base.html" %}
+
+{% block title %}Demand Forecasting - MedStock{% endblock %}
+
+{% block content %}
+
+<div class="container-fluid py-4">
+
+    <div class="mb-4">
+        <h2 class="fw-bold">Medicine Demand Forecasting</h2>
+        <p class="text-muted mb-0">
+            Estimate future product requirements using historical consumption
+            or clearly identified planning estimates.
+        </p>
+    </div>
+
+    <!-- SUMMARY CARDS -->
+    <div class="row g-3 mb-4">
+
+        {% for label, color in [
+            ("Reorder Required", "danger"),
+            ("Reorder Soon", "warning"),
+            ("Sufficient Stock", "success"),
+            ("Low Demand", "info"),
+            ("Insufficient Data", "secondary")
+        ] %}
+
+        <div class="col-md-4 col-lg">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <p class="text-muted mb-1">{{ label }}</p>
+                    <h3 class="fw-bold text-{{ color }}">
+                        {{ forecast_summary[label] }}
+                    </h3>
+                </div>
+            </div>
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    <!-- FORECAST TABLE -->
+    <div class="card shadow-sm border-0">
+
+        <div class="card-header bg-transparent py-3">
+            <h5 class="mb-0 fw-bold">Product-wise Demand Forecast</h5>
+        </div>
+
+        <div class="card-body">
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Batch</th>
+                            <th>Current Stock</th>
+                            <th>Daily Demand</th>
+                            <th>7-Day Forecast</th>
+                            <th>7-Day Shortage</th>
+                            <th>15-Day Forecast</th>
+                            <th>15-Day Shortage</th>
+                            <th>30-Day Forecast</th>
+                            <th>30-Day Shortage</th>
+                            <th>Forecast Source</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        {% for item in forecasts %}
+
+                        {% set medicine = item.medicine %}
+                        {% set forecast = item.forecast %}
+
+                        <tr>
+
+                            <td class="fw-semibold">
+                                {{ medicine.name }}
+                            </td>
+
+                            <td>{{ medicine.category }}</td>
+
+                            <td>{{ medicine.batch_number }}</td>
+
+                            <td>{{ medicine.quantity }}</td>
+
+                            <td>{{ forecast.daily_demand }}</td>
+
+                            <td>{{ forecast.forecast_7_days }}</td>
+
+                            <td>
+                                {% if forecast.shortage_7_days > 0 %}
+                                    <span class="text-danger fw-semibold">
+                                        {{ forecast.shortage_7_days }}
+                                    </span>
+                                {% else %}
+                                    <span class="text-success">0</span>
+                                {% endif %}
+                            </td>
+
+                            <td>{{ forecast.forecast_15_days }}</td>
+
+                            <td>
+                                {% if forecast.shortage_15_days > 0 %}
+                                    <span class="text-danger fw-semibold">
+                                        {{ forecast.shortage_15_days }}
+                                    </span>
+                                {% else %}
+                                    <span class="text-success">0</span>
+                                {% endif %}
+                            </td>
+
+                            <td>{{ forecast.forecast_30_days }}</td>
+
+                            <td>
+                                {% if forecast.shortage_30_days > 0 %}
+                                    <span class="text-danger fw-semibold">
+                                        {{ forecast.shortage_30_days }}
+                                    </span>
+                                {% else %}
+                                    <span class="text-success">0</span>
+                                {% endif %}
+                            </td>
+
+                            <td>
+                                {% if forecast.forecast_source == "Historical Forecast" %}
+                                    <span class="badge bg-primary">
+                                        Historical
+                                    </span>
+                                {% elif forecast.forecast_source == "Estimated Forecast" %}
+                                    <span class="badge bg-info text-dark">
+                                        Estimated
+                                    </span>
+                                {% else %}
+                                    <span class="badge bg-secondary">
+                                        {{ forecast.forecast_source }}
+                                    </span>
+                                {% endif %}
+                            </td>
+
+                            <td>
+                                {% if forecast.status == "Reorder Required" %}
+                                    <span class="badge bg-danger">
+                                        Reorder Required
+                                    </span>
+                                {% elif forecast.status == "Reorder Soon" %}
+                                    <span class="badge bg-warning text-dark">
+                                        Reorder Soon
+                                    </span>
+                                {% elif forecast.status == "Sufficient Stock" %}
+                                    <span class="badge bg-success">
+                                        Sufficient Stock
+                                    </span>
+                                {% elif forecast.status == "Low Demand" %}
+                                    <span class="badge bg-info text-dark">
+                                        Low Demand
+                                    </span>
+                                {% else %}
+                                    <span class="badge bg-secondary">
+                                        {{ forecast.status }}
+                                    </span>
+                                {% endif %}
+                            </td>
+
+                        </tr>
+
+                        <tr class="table-light">
+                            <td colspan="13" class="small text-muted">
+                                <strong>Reliability:</strong>
+                                {{ forecast.reliability }}
+
+                                <span class="mx-2">|</span>
+
+                                <strong>Recommendation:</strong>
+                                {{ forecast.recommendation }}
+                            </td>
+                        </tr>
+
+                        {% else %}
+
+                        <tr>
+                            <td colspan="13"
+                                class="text-center text-muted py-4">
+                                No products available for forecasting.
+                            </td>
+                        </tr>
+
+                        {% endfor %}
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- METHODOLOGY -->
+    <div class="alert alert-info mt-4">
+
+        <h6 class="fw-bold">How demand forecasting works</h6>
+
+        <ul class="mb-2">
+            <li>
+                <strong>Historical Forecast:</strong>
+                Uses recorded stock-out transactions from the previous
+                90 days to calculate average daily consumption.
+            </li>
+
+            <li>
+                <strong>Estimated Forecast:</strong>
+                When no recent stock-out history exists, estimates daily
+                demand as 10% of the product's minimum stock level.
+            </li>
+
+            <li>
+                Future requirements are calculated for 7, 15 and 30 days.
+            </li>
+
+            <li>
+                Shortage values indicate the estimated quantity by which
+                future demand exceeds current stock.
+            </li>
+        </ul>
+
+        <strong>Important:</strong>
+        Estimated forecasts are planning assumptions, not actual recorded
+        consumption. Forecast accuracy depends on the quality of available
+        transaction data.
+
+    </div>
+
+</div>
+
+{% endblock %}

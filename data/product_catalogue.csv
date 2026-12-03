@@ -1,0 +1,501 @@
+name,category,batch_number,quantity,minimum_stock,price,expiry_date
+Paracetamol - Pack of 10,Medicines,MEDSTOCK-DEMO-0001,57,15,8.75,2027-06-02
+Paracetamol - Pack of 15,Medicines,MEDSTOCK-DEMO-0002,64,20,12.5,2027-06-03
+Paracetamol - Pack of 20,Medicines,MEDSTOCK-DEMO-0003,71,25,16.25,2027-06-04
+Paracetamol - Pack of 30,Medicines,MEDSTOCK-DEMO-0004,78,10,20.0,2027-06-05
+Paracetamol - Pack of 50,Medicines,MEDSTOCK-DEMO-0005,85,15,23.75,2027-06-06
+Cetirizine - Pack of 10,Medicines,MEDSTOCK-DEMO-0006,92,20,27.5,2027-06-07
+Cetirizine - Pack of 15,Medicines,MEDSTOCK-DEMO-0007,99,25,31.25,2027-06-08
+Cetirizine - Pack of 20,Medicines,MEDSTOCK-DEMO-0008,106,10,35.0,2027-06-09
+Cetirizine - Pack of 30,Medicines,MEDSTOCK-DEMO-0009,113,15,38.75,2027-06-10
+Cetirizine - Pack of 50,Medicines,MEDSTOCK-DEMO-0010,120,20,42.5,2027-06-11
+Amoxicillin - Pack of 10,Medicines,MEDSTOCK-DEMO-0011,127,25,46.25,2027-06-12
+Amoxicillin - Pack of 15,Medicines,MEDSTOCK-DEMO-0012,134,10,50.0,2027-06-13
+Amoxicillin - Pack of 20,Medicines,MEDSTOCK-DEMO-0013,141,15,53.75,2027-06-14
+Amoxicillin - Pack of 30,Medicines,MEDSTOCK-DEMO-0014,148,20,57.5,2027-06-15
+Amoxicillin - Pack of 50,Medicines,MEDSTOCK-DEMO-0015,155,25,61.25,2027-06-16
+Azithromycin - Pack of 10,Medicines,MEDSTOCK-DEMO-0016,162,10,65.0,2027-06-17
+Azithromycin - Pack of 15,Medicines,MEDSTOCK-DEMO-0017,169,15,68.75,2027-06-18
+Azithromycin - Pack of 20,Medicines,MEDSTOCK-DEMO-0018,176,20,72.5,2027-06-19
+Azithromycin - Pack of 30,Medicines,MEDSTOCK-DEMO-0019,183,25,76.25,2027-06-20
+Azithromycin - Pack of 50,Medicines,MEDSTOCK-DEMO-0020,190,10,80.0,2027-06-21
+Ibuprofen - Pack of 10,Medicines,MEDSTOCK-DEMO-0021,197,15,83.75,2027-06-22
+Ibuprofen - Pack of 15,Medicines,MEDSTOCK-DEMO-0022,204,20,87.5,2027-06-23
+Ibuprofen - Pack of 20,Medicines,MEDSTOCK-DEMO-0023,211,25,91.25,2027-06-24
+Ibuprofen - Pack of 30,Medicines,MEDSTOCK-DEMO-0024,218,10,95.0,2027-06-25
+Ibuprofen - Pack of 50,Medicines,MEDSTOCK-DEMO-0025,225,15,98.75,2027-06-26
+Diclofenac - Pack of 10,Medicines,MEDSTOCK-DEMO-0026,232,20,102.5,2027-06-27
+Diclofenac - Pack of 15,Medicines,MEDSTOCK-DEMO-0027,239,25,106.25,2027-06-28
+Diclofenac - Pack of 20,Medicines,MEDSTOCK-DEMO-0028,246,10,110.0,2027-06-29
+Diclofenac - Pack of 30,Medicines,MEDSTOCK-DEMO-0029,253,15,113.75,2027-06-30
+Diclofenac - Pack of 50,Medicines,MEDSTOCK-DEMO-0030,260,20,117.5,2027-07-01
+Metformin - Pack of 10,Medicines,MEDSTOCK-DEMO-0031,267,25,121.25,2027-07-02
+Metformin - Pack of 15,Medicines,MEDSTOCK-DEMO-0032,274,10,125.0,2027-07-03
+Metformin - Pack of 20,Medicines,MEDSTOCK-DEMO-0033,281,15,128.75,2027-07-04
+Metformin - Pack of 30,Medicines,MEDSTOCK-DEMO-0034,288,20,132.5,2027-07-05
+Metformin - Pack of 50,Medicines,MEDSTOCK-DEMO-0035,295,25,136.25,2027-07-06
+Amlodipine - Pack of 10,Medicines,MEDSTOCK-DEMO-0036,302,10,140.0,2027-07-07
+Amlodipine - Pack of 15,Medicines,MEDSTOCK-DEMO-0037,309,15,143.75,2027-07-08
+Amlodipine - Pack of 20,Medicines,MEDSTOCK-DEMO-0038,316,20,147.5,2027-07-09
+Amlodipine - Pack of 30,Medicines,MEDSTOCK-DEMO-0039,323,25,151.25,2027-07-10
+Amlodipine - Pack of 50,Medicines,MEDSTOCK-DEMO-0040,330,10,155.0,2027-07-11
+Atorvastatin - Pack of 10,Medicines,MEDSTOCK-DEMO-0041,337,15,158.75,2027-07-12
+Atorvastatin - Pack of 15,Medicines,MEDSTOCK-DEMO-0042,344,20,162.5,2027-07-13
+Atorvastatin - Pack of 20,Medicines,MEDSTOCK-DEMO-0043,351,25,166.25,2027-07-14
+Atorvastatin - Pack of 30,Medicines,MEDSTOCK-DEMO-0044,358,10,170.0,2027-07-15
+Atorvastatin - Pack of 50,Medicines,MEDSTOCK-DEMO-0045,365,15,173.75,2027-07-16
+Omeprazole - Pack of 10,Medicines,MEDSTOCK-DEMO-0046,372,20,177.5,2027-07-17
+Omeprazole - Pack of 15,Medicines,MEDSTOCK-DEMO-0047,379,25,181.25,2027-07-18
+Omeprazole - Pack of 20,Medicines,MEDSTOCK-DEMO-0048,386,10,185.0,2027-07-19
+Omeprazole - Pack of 30,Medicines,MEDSTOCK-DEMO-0049,393,15,188.75,2027-07-20
+Omeprazole - Pack of 50,Medicines,MEDSTOCK-DEMO-0050,400,20,192.5,2027-07-21
+Pantoprazole - Pack of 10,Medicines,MEDSTOCK-DEMO-0051,407,25,196.25,2027-07-22
+Pantoprazole - Pack of 15,Medicines,MEDSTOCK-DEMO-0052,414,10,200.0,2027-07-23
+Pantoprazole - Pack of 20,Medicines,MEDSTOCK-DEMO-0053,421,15,203.75,2027-07-24
+Pantoprazole - Pack of 30,Medicines,MEDSTOCK-DEMO-0054,428,20,207.5,2027-07-25
+Pantoprazole - Pack of 50,Medicines,MEDSTOCK-DEMO-0055,435,25,211.25,2027-07-26
+Montelukast - Pack of 10,Medicines,MEDSTOCK-DEMO-0056,442,10,215.0,2027-07-27
+Montelukast - Pack of 15,Medicines,MEDSTOCK-DEMO-0057,449,15,218.75,2027-07-28
+Montelukast - Pack of 20,Medicines,MEDSTOCK-DEMO-0058,456,20,222.5,2027-07-29
+Montelukast - Pack of 30,Medicines,MEDSTOCK-DEMO-0059,463,25,226.25,2027-07-30
+Montelukast - Pack of 50,Medicines,MEDSTOCK-DEMO-0060,470,10,230.0,2027-07-31
+Vitamin C - Pack of 10,Medicines,MEDSTOCK-DEMO-0061,477,15,233.75,2027-08-01
+Vitamin C - Pack of 15,Medicines,MEDSTOCK-DEMO-0062,484,20,237.5,2027-08-02
+Vitamin C - Pack of 20,Medicines,MEDSTOCK-DEMO-0063,491,25,241.25,2027-08-03
+Vitamin C - Pack of 30,Medicines,MEDSTOCK-DEMO-0064,498,10,245.0,2027-08-04
+Vitamin C - Pack of 50,Medicines,MEDSTOCK-DEMO-0065,54,15,248.75,2027-08-05
+Vitamin D3 - Pack of 10,Medicines,MEDSTOCK-DEMO-0066,61,20,252.5,2027-08-06
+Vitamin D3 - Pack of 15,Medicines,MEDSTOCK-DEMO-0067,68,25,256.25,2027-08-07
+Vitamin D3 - Pack of 20,Medicines,MEDSTOCK-DEMO-0068,75,10,260.0,2027-08-08
+Vitamin D3 - Pack of 30,Medicines,MEDSTOCK-DEMO-0069,82,15,263.75,2027-08-09
+Vitamin D3 - Pack of 50,Medicines,MEDSTOCK-DEMO-0070,89,20,267.5,2027-08-10
+Calcium - Pack of 10,Medicines,MEDSTOCK-DEMO-0071,96,25,271.25,2027-08-11
+Calcium - Pack of 15,Medicines,MEDSTOCK-DEMO-0072,103,10,275.0,2027-08-12
+Calcium - Pack of 20,Medicines,MEDSTOCK-DEMO-0073,110,15,278.75,2027-08-13
+Calcium - Pack of 30,Medicines,MEDSTOCK-DEMO-0074,117,20,282.5,2027-08-14
+Calcium - Pack of 50,Medicines,MEDSTOCK-DEMO-0075,124,25,286.25,2027-08-15
+Iron Supplement - Pack of 10,Medicines,MEDSTOCK-DEMO-0076,131,10,290.0,2027-08-16
+Iron Supplement - Pack of 15,Medicines,MEDSTOCK-DEMO-0077,138,15,293.75,2027-08-17
+Iron Supplement - Pack of 20,Medicines,MEDSTOCK-DEMO-0078,145,20,297.5,2027-08-18
+Iron Supplement - Pack of 30,Medicines,MEDSTOCK-DEMO-0079,152,25,301.25,2027-08-19
+Iron Supplement - Pack of 50,Medicines,MEDSTOCK-DEMO-0080,159,10,305.0,2027-08-20
+ORS - Pack of 10,Medicines,MEDSTOCK-DEMO-0081,166,15,308.75,2027-08-21
+ORS - Pack of 15,Medicines,MEDSTOCK-DEMO-0082,173,20,312.5,2027-08-22
+ORS - Pack of 20,Medicines,MEDSTOCK-DEMO-0083,180,25,316.25,2027-08-23
+ORS - Pack of 30,Medicines,MEDSTOCK-DEMO-0084,187,10,320.0,2027-08-24
+ORS - Pack of 50,Medicines,MEDSTOCK-DEMO-0085,194,15,323.75,2027-08-25
+Antacid - Pack of 10,Medicines,MEDSTOCK-DEMO-0086,201,20,327.5,2027-08-26
+Antacid - Pack of 15,Medicines,MEDSTOCK-DEMO-0087,208,25,331.25,2027-08-27
+Antacid - Pack of 20,Medicines,MEDSTOCK-DEMO-0088,215,10,335.0,2027-08-28
+Antacid - Pack of 30,Medicines,MEDSTOCK-DEMO-0089,222,15,338.75,2027-08-29
+Antacid - Pack of 50,Medicines,MEDSTOCK-DEMO-0090,229,20,342.5,2027-08-30
+Cough Syrup - Pack of 10,Medicines,MEDSTOCK-DEMO-0091,236,25,346.25,2027-08-31
+Cough Syrup - Pack of 15,Medicines,MEDSTOCK-DEMO-0092,243,10,350.0,2027-09-01
+Cough Syrup - Pack of 20,Medicines,MEDSTOCK-DEMO-0093,250,15,353.75,2027-09-02
+Cough Syrup - Pack of 30,Medicines,MEDSTOCK-DEMO-0094,257,20,357.5,2027-09-03
+Cough Syrup - Pack of 50,Medicines,MEDSTOCK-DEMO-0095,264,25,361.25,2027-09-04
+Antiseptic Solution - Pack of 10,Medicines,MEDSTOCK-DEMO-0096,271,10,365.0,2027-09-05
+Antiseptic Solution - Pack of 15,Medicines,MEDSTOCK-DEMO-0097,278,15,368.75,2027-09-06
+Antiseptic Solution - Pack of 20,Medicines,MEDSTOCK-DEMO-0098,285,20,372.5,2027-09-07
+Antiseptic Solution - Pack of 30,Medicines,MEDSTOCK-DEMO-0099,292,25,376.25,2027-09-08
+Antiseptic Solution - Pack of 50,Medicines,MEDSTOCK-DEMO-0100,299,10,380.0,2027-09-09
+Sterile Gauze - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0101,306,15,383.75,2027-09-10
+Sterile Gauze - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0102,313,20,387.5,2027-09-11
+Sterile Gauze - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0103,320,25,391.25,2027-09-12
+Sterile Gauze - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0104,327,10,395.0,2027-09-13
+Sterile Gauze - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0105,334,15,398.75,2027-09-14
+Cotton Roll - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0106,341,20,402.5,2027-09-15
+Cotton Roll - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0107,348,25,406.25,2027-09-16
+Cotton Roll - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0108,355,10,410.0,2027-09-17
+Cotton Roll - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0109,362,15,413.75,2027-09-18
+Cotton Roll - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0110,369,20,417.5,2027-09-19
+Adhesive Bandage - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0111,376,25,421.25,2027-09-20
+Adhesive Bandage - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0112,383,10,425.0,2027-09-21
+Adhesive Bandage - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0113,390,15,428.75,2027-09-22
+Adhesive Bandage - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0114,397,20,432.5,2027-09-23
+Adhesive Bandage - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0115,404,25,436.25,2027-09-24
+Crepe Bandage - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0116,411,10,440.0,2027-09-25
+Crepe Bandage - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0117,418,15,443.75,2027-09-26
+Crepe Bandage - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0118,425,20,447.5,2027-09-27
+Crepe Bandage - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0119,432,25,451.25,2027-09-28
+Crepe Bandage - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0120,439,10,455.0,2027-09-29
+Wound Dressing - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0121,446,15,458.75,2027-09-30
+Wound Dressing - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0122,453,20,462.5,2027-10-01
+Wound Dressing - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0123,460,25,466.25,2027-10-02
+Wound Dressing - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0124,467,10,470.0,2027-10-03
+Wound Dressing - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0125,474,15,473.75,2027-10-04
+Medical Tape - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0126,481,20,477.5,2027-10-05
+Medical Tape - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0127,488,25,481.25,2027-10-06
+Medical Tape - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0128,495,10,485.0,2027-10-07
+Medical Tape - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0129,51,15,488.75,2027-10-08
+Medical Tape - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0130,58,20,492.5,2027-10-09
+Burn Dressing - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0131,65,25,496.25,2027-10-10
+Burn Dressing - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0132,72,10,5.0,2027-10-11
+Burn Dressing - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0133,79,15,8.75,2027-10-12
+Burn Dressing - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0134,86,20,12.5,2027-10-13
+Burn Dressing - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0135,93,25,16.25,2027-10-14
+Elastic Bandage - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0136,100,10,20.0,2027-10-15
+Elastic Bandage - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0137,107,15,23.75,2027-10-16
+Elastic Bandage - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0138,114,20,27.5,2027-10-17
+Elastic Bandage - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0139,121,25,31.25,2027-10-18
+Elastic Bandage - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0140,128,10,35.0,2027-10-19
+Eye Pad - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0141,135,15,38.75,2027-10-20
+Eye Pad - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0142,142,20,42.5,2027-10-21
+Eye Pad - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0143,149,25,46.25,2027-10-22
+Eye Pad - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0144,156,10,50.0,2027-10-23
+Eye Pad - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0145,163,15,53.75,2027-10-24
+Antiseptic Wipes - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0146,170,20,57.5,2027-10-25
+Antiseptic Wipes - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0147,177,25,61.25,2027-10-26
+Antiseptic Wipes - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0148,184,10,65.0,2027-10-27
+Antiseptic Wipes - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0149,191,15,68.75,2027-10-28
+Antiseptic Wipes - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0150,198,20,72.5,2027-10-29
+Surgical Cotton - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0151,205,25,76.25,2027-10-30
+Surgical Cotton - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0152,212,10,80.0,2027-10-31
+Surgical Cotton - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0153,219,15,83.75,2027-11-01
+Surgical Cotton - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0154,226,20,87.5,2027-11-02
+Surgical Cotton - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0155,233,25,91.25,2027-11-03
+Plaster Strip - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0156,240,10,95.0,2027-11-04
+Plaster Strip - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0157,247,15,98.75,2027-11-05
+Plaster Strip - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0158,254,20,102.5,2027-11-06
+Plaster Strip - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0159,261,25,106.25,2027-11-07
+Plaster Strip - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0160,268,10,110.0,2027-11-08
+First Aid Kit - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0161,275,15,113.75,2027-11-09
+First Aid Kit - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0162,282,20,117.5,2027-11-10
+First Aid Kit - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0163,289,25,121.25,2027-11-11
+First Aid Kit - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0164,296,10,125.0,2027-11-12
+First Aid Kit - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0165,303,15,128.75,2027-11-13
+Triangular Bandage - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0166,310,20,132.5,2027-11-14
+Triangular Bandage - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0167,317,25,136.25,2027-11-15
+Triangular Bandage - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0168,324,10,140.0,2027-11-16
+Triangular Bandage - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0169,331,15,143.75,2027-11-17
+Triangular Bandage - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0170,338,20,147.5,2027-11-18
+Wound Cleaning Solution - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0171,345,25,151.25,2027-11-19
+Wound Cleaning Solution - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0172,352,10,155.0,2027-11-20
+Wound Cleaning Solution - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0173,359,15,158.75,2027-11-21
+Wound Cleaning Solution - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0174,366,20,162.5,2027-11-22
+Wound Cleaning Solution - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0175,373,25,166.25,2027-11-23
+Disposable Dressing Pack - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0176,380,10,170.0,2027-11-24
+Disposable Dressing Pack - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0177,387,15,173.75,2027-11-25
+Disposable Dressing Pack - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0178,394,20,177.5,2027-11-26
+Disposable Dressing Pack - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0179,401,25,181.25,2027-11-27
+Disposable Dressing Pack - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0180,408,10,185.0,2027-11-28
+Absorbent Gauze - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0181,415,15,188.75,2027-11-29
+Absorbent Gauze - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0182,422,20,192.5,2027-11-30
+Absorbent Gauze - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0183,429,25,196.25,2027-12-01
+Absorbent Gauze - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0184,436,10,200.0,2027-12-02
+Absorbent Gauze - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0185,443,15,203.75,2027-12-03
+Sterile Swabs - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0186,450,20,207.5,2027-12-04
+Sterile Swabs - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0187,457,25,211.25,2027-12-05
+Sterile Swabs - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0188,464,10,215.0,2027-12-06
+Sterile Swabs - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0189,471,15,218.75,2027-12-07
+Sterile Swabs - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0190,478,20,222.5,2027-12-08
+Medical Adhesive Tape - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0191,485,25,226.25,2027-12-09
+Medical Adhesive Tape - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0192,492,10,230.0,2027-12-10
+Medical Adhesive Tape - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0193,499,15,233.75,2027-12-11
+Medical Adhesive Tape - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0194,55,20,237.5,2027-12-12
+Medical Adhesive Tape - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0195,62,25,241.25,2027-12-13
+Ice Pack - Pack of 10,First Aid Supplies,MEDSTOCK-DEMO-0196,69,10,245.0,2027-12-14
+Ice Pack - Pack of 15,First Aid Supplies,MEDSTOCK-DEMO-0197,76,15,248.75,2027-12-15
+Ice Pack - Pack of 20,First Aid Supplies,MEDSTOCK-DEMO-0198,83,20,252.5,2027-12-16
+Ice Pack - Pack of 30,First Aid Supplies,MEDSTOCK-DEMO-0199,90,25,256.25,2027-12-17
+Ice Pack - Pack of 50,First Aid Supplies,MEDSTOCK-DEMO-0200,97,10,260.0,2027-12-18
+Disposable Gloves - Pack of 10,PPE,MEDSTOCK-DEMO-0201,104,15,263.75,2027-12-19
+Disposable Gloves - Pack of 15,PPE,MEDSTOCK-DEMO-0202,111,20,267.5,2027-12-20
+Disposable Gloves - Pack of 20,PPE,MEDSTOCK-DEMO-0203,118,25,271.25,2027-12-21
+Disposable Gloves - Pack of 30,PPE,MEDSTOCK-DEMO-0204,125,10,275.0,2027-12-22
+Disposable Gloves - Pack of 50,PPE,MEDSTOCK-DEMO-0205,132,15,278.75,2027-12-23
+Nitrile Gloves - Pack of 10,PPE,MEDSTOCK-DEMO-0206,139,20,282.5,2027-12-24
+Nitrile Gloves - Pack of 15,PPE,MEDSTOCK-DEMO-0207,146,25,286.25,2027-12-25
+Nitrile Gloves - Pack of 20,PPE,MEDSTOCK-DEMO-0208,153,10,290.0,2027-12-26
+Nitrile Gloves - Pack of 30,PPE,MEDSTOCK-DEMO-0209,160,15,293.75,2027-12-27
+Nitrile Gloves - Pack of 50,PPE,MEDSTOCK-DEMO-0210,167,20,297.5,2027-12-28
+Latex Gloves - Pack of 10,PPE,MEDSTOCK-DEMO-0211,174,25,301.25,2027-12-29
+Latex Gloves - Pack of 15,PPE,MEDSTOCK-DEMO-0212,181,10,305.0,2027-12-30
+Latex Gloves - Pack of 20,PPE,MEDSTOCK-DEMO-0213,188,15,308.75,2027-12-31
+Latex Gloves - Pack of 30,PPE,MEDSTOCK-DEMO-0214,195,20,312.5,2028-01-01
+Latex Gloves - Pack of 50,PPE,MEDSTOCK-DEMO-0215,202,25,316.25,2028-01-02
+Surgical Masks - Pack of 10,PPE,MEDSTOCK-DEMO-0216,209,10,320.0,2028-01-03
+Surgical Masks - Pack of 15,PPE,MEDSTOCK-DEMO-0217,216,15,323.75,2028-01-04
+Surgical Masks - Pack of 20,PPE,MEDSTOCK-DEMO-0218,223,20,327.5,2028-01-05
+Surgical Masks - Pack of 30,PPE,MEDSTOCK-DEMO-0219,230,25,331.25,2028-01-06
+Surgical Masks - Pack of 50,PPE,MEDSTOCK-DEMO-0220,237,10,335.0,2028-01-07
+N95 Masks - Pack of 10,PPE,MEDSTOCK-DEMO-0221,244,15,338.75,2028-01-08
+N95 Masks - Pack of 15,PPE,MEDSTOCK-DEMO-0222,251,20,342.5,2028-01-09
+N95 Masks - Pack of 20,PPE,MEDSTOCK-DEMO-0223,258,25,346.25,2028-01-10
+N95 Masks - Pack of 30,PPE,MEDSTOCK-DEMO-0224,265,10,350.0,2028-01-11
+N95 Masks - Pack of 50,PPE,MEDSTOCK-DEMO-0225,272,15,353.75,2028-01-12
+Face Shield - Pack of 10,PPE,MEDSTOCK-DEMO-0226,279,20,357.5,2028-01-13
+Face Shield - Pack of 15,PPE,MEDSTOCK-DEMO-0227,286,25,361.25,2028-01-14
+Face Shield - Pack of 20,PPE,MEDSTOCK-DEMO-0228,293,10,365.0,2028-01-15
+Face Shield - Pack of 30,PPE,MEDSTOCK-DEMO-0229,300,15,368.75,2028-01-16
+Face Shield - Pack of 50,PPE,MEDSTOCK-DEMO-0230,307,20,372.5,2028-01-17
+Disposable Apron - Pack of 10,PPE,MEDSTOCK-DEMO-0231,314,25,376.25,2028-01-18
+Disposable Apron - Pack of 15,PPE,MEDSTOCK-DEMO-0232,321,10,380.0,2028-01-19
+Disposable Apron - Pack of 20,PPE,MEDSTOCK-DEMO-0233,328,15,383.75,2028-01-20
+Disposable Apron - Pack of 30,PPE,MEDSTOCK-DEMO-0234,335,20,387.5,2028-01-21
+Disposable Apron - Pack of 50,PPE,MEDSTOCK-DEMO-0235,342,25,391.25,2028-01-22
+Protective Gown - Pack of 10,PPE,MEDSTOCK-DEMO-0236,349,10,395.0,2028-01-23
+Protective Gown - Pack of 15,PPE,MEDSTOCK-DEMO-0237,356,15,398.75,2028-01-24
+Protective Gown - Pack of 20,PPE,MEDSTOCK-DEMO-0238,363,20,402.5,2028-01-25
+Protective Gown - Pack of 30,PPE,MEDSTOCK-DEMO-0239,370,25,406.25,2028-01-26
+Protective Gown - Pack of 50,PPE,MEDSTOCK-DEMO-0240,377,10,410.0,2028-01-27
+Shoe Covers - Pack of 10,PPE,MEDSTOCK-DEMO-0241,384,15,413.75,2028-01-28
+Shoe Covers - Pack of 15,PPE,MEDSTOCK-DEMO-0242,391,20,417.5,2028-01-29
+Shoe Covers - Pack of 20,PPE,MEDSTOCK-DEMO-0243,398,25,421.25,2028-01-30
+Shoe Covers - Pack of 30,PPE,MEDSTOCK-DEMO-0244,405,10,425.0,2028-01-31
+Shoe Covers - Pack of 50,PPE,MEDSTOCK-DEMO-0245,412,15,428.75,2028-02-01
+Hair Covers - Pack of 10,PPE,MEDSTOCK-DEMO-0246,419,20,432.5,2028-02-02
+Hair Covers - Pack of 15,PPE,MEDSTOCK-DEMO-0247,426,25,436.25,2028-02-03
+Hair Covers - Pack of 20,PPE,MEDSTOCK-DEMO-0248,433,10,440.0,2028-02-04
+Hair Covers - Pack of 30,PPE,MEDSTOCK-DEMO-0249,440,15,443.75,2028-02-05
+Hair Covers - Pack of 50,PPE,MEDSTOCK-DEMO-0250,447,20,447.5,2028-02-06
+Safety Goggles - Pack of 10,PPE,MEDSTOCK-DEMO-0251,454,25,451.25,2028-02-07
+Safety Goggles - Pack of 15,PPE,MEDSTOCK-DEMO-0252,461,10,455.0,2028-02-08
+Safety Goggles - Pack of 20,PPE,MEDSTOCK-DEMO-0253,468,15,458.75,2028-02-09
+Safety Goggles - Pack of 30,PPE,MEDSTOCK-DEMO-0254,475,20,462.5,2028-02-10
+Safety Goggles - Pack of 50,PPE,MEDSTOCK-DEMO-0255,482,25,466.25,2028-02-11
+Isolation Gown - Pack of 10,PPE,MEDSTOCK-DEMO-0256,489,10,470.0,2028-02-12
+Isolation Gown - Pack of 15,PPE,MEDSTOCK-DEMO-0257,496,15,473.75,2028-02-13
+Isolation Gown - Pack of 20,PPE,MEDSTOCK-DEMO-0258,52,20,477.5,2028-02-14
+Isolation Gown - Pack of 30,PPE,MEDSTOCK-DEMO-0259,59,25,481.25,2028-02-15
+Isolation Gown - Pack of 50,PPE,MEDSTOCK-DEMO-0260,66,10,485.0,2028-02-16
+Disposable Cap - Pack of 10,PPE,MEDSTOCK-DEMO-0261,73,15,488.75,2028-02-17
+Disposable Cap - Pack of 15,PPE,MEDSTOCK-DEMO-0262,80,20,492.5,2028-02-18
+Disposable Cap - Pack of 20,PPE,MEDSTOCK-DEMO-0263,87,25,496.25,2028-02-19
+Disposable Cap - Pack of 30,PPE,MEDSTOCK-DEMO-0264,94,10,5.0,2028-02-20
+Disposable Cap - Pack of 50,PPE,MEDSTOCK-DEMO-0265,101,15,8.75,2028-02-21
+Protective Sleeves - Pack of 10,PPE,MEDSTOCK-DEMO-0266,108,20,12.5,2028-02-22
+Protective Sleeves - Pack of 15,PPE,MEDSTOCK-DEMO-0267,115,25,16.25,2028-02-23
+Protective Sleeves - Pack of 20,PPE,MEDSTOCK-DEMO-0268,122,10,20.0,2028-02-24
+Protective Sleeves - Pack of 30,PPE,MEDSTOCK-DEMO-0269,129,15,23.75,2028-02-25
+Protective Sleeves - Pack of 50,PPE,MEDSTOCK-DEMO-0270,136,20,27.5,2028-02-26
+Respirator Mask - Pack of 10,PPE,MEDSTOCK-DEMO-0271,143,25,31.25,2028-02-27
+Respirator Mask - Pack of 15,PPE,MEDSTOCK-DEMO-0272,150,10,35.0,2028-02-28
+Respirator Mask - Pack of 20,PPE,MEDSTOCK-DEMO-0273,157,15,38.75,2028-02-29
+Respirator Mask - Pack of 30,PPE,MEDSTOCK-DEMO-0274,164,20,42.5,2028-03-01
+Respirator Mask - Pack of 50,PPE,MEDSTOCK-DEMO-0275,171,25,46.25,2028-03-02
+Medical Coverall - Pack of 10,PPE,MEDSTOCK-DEMO-0276,178,10,50.0,2028-03-03
+Medical Coverall - Pack of 15,PPE,MEDSTOCK-DEMO-0277,185,15,53.75,2028-03-04
+Medical Coverall - Pack of 20,PPE,MEDSTOCK-DEMO-0278,192,20,57.5,2028-03-05
+Medical Coverall - Pack of 30,PPE,MEDSTOCK-DEMO-0279,199,25,61.25,2028-03-06
+Medical Coverall - Pack of 50,PPE,MEDSTOCK-DEMO-0280,206,10,65.0,2028-03-07
+Splash Protection Mask - Pack of 10,PPE,MEDSTOCK-DEMO-0281,213,15,68.75,2028-03-08
+Splash Protection Mask - Pack of 15,PPE,MEDSTOCK-DEMO-0282,220,20,72.5,2028-03-09
+Splash Protection Mask - Pack of 20,PPE,MEDSTOCK-DEMO-0283,227,25,76.25,2028-03-10
+Splash Protection Mask - Pack of 30,PPE,MEDSTOCK-DEMO-0284,234,10,80.0,2028-03-11
+Splash Protection Mask - Pack of 50,PPE,MEDSTOCK-DEMO-0285,241,15,83.75,2028-03-12
+Disposable PPE Kit - Pack of 10,PPE,MEDSTOCK-DEMO-0286,248,20,87.5,2028-03-13
+Disposable PPE Kit - Pack of 15,PPE,MEDSTOCK-DEMO-0287,255,25,91.25,2028-03-14
+Disposable PPE Kit - Pack of 20,PPE,MEDSTOCK-DEMO-0288,262,10,95.0,2028-03-15
+Disposable PPE Kit - Pack of 30,PPE,MEDSTOCK-DEMO-0289,269,15,98.75,2028-03-16
+Disposable PPE Kit - Pack of 50,PPE,MEDSTOCK-DEMO-0290,276,20,102.5,2028-03-17
+Protective Glasses - Pack of 10,PPE,MEDSTOCK-DEMO-0291,283,25,106.25,2028-03-18
+Protective Glasses - Pack of 15,PPE,MEDSTOCK-DEMO-0292,290,10,110.0,2028-03-19
+Protective Glasses - Pack of 20,PPE,MEDSTOCK-DEMO-0293,297,15,113.75,2028-03-20
+Protective Glasses - Pack of 30,PPE,MEDSTOCK-DEMO-0294,304,20,117.5,2028-03-21
+Protective Glasses - Pack of 50,PPE,MEDSTOCK-DEMO-0295,311,25,121.25,2028-03-22
+Biohazard Bag - Pack of 10,PPE,MEDSTOCK-DEMO-0296,318,10,125.0,2028-03-23
+Biohazard Bag - Pack of 15,PPE,MEDSTOCK-DEMO-0297,325,15,128.75,2028-03-24
+Biohazard Bag - Pack of 20,PPE,MEDSTOCK-DEMO-0298,332,20,132.5,2028-03-25
+Biohazard Bag - Pack of 30,PPE,MEDSTOCK-DEMO-0299,339,25,136.25,2028-03-26
+Biohazard Bag - Pack of 50,PPE,MEDSTOCK-DEMO-0300,346,10,140.0,2028-03-27
+Disposable Syringe - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0301,353,15,143.75,2028-03-28
+Disposable Syringe - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0302,360,20,147.5,2028-03-29
+Disposable Syringe - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0303,367,25,151.25,2028-03-30
+Disposable Syringe - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0304,374,10,155.0,2028-03-31
+Disposable Syringe - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0305,381,15,158.75,2028-04-01
+IV Cannula - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0306,388,20,162.5,2028-04-02
+IV Cannula - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0307,395,25,166.25,2028-04-03
+IV Cannula - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0308,402,10,170.0,2028-04-04
+IV Cannula - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0309,409,15,173.75,2028-04-05
+IV Cannula - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0310,416,20,177.5,2028-04-06
+IV Infusion Set - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0311,423,25,181.25,2028-04-07
+IV Infusion Set - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0312,430,10,185.0,2028-04-08
+IV Infusion Set - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0313,437,15,188.75,2028-04-09
+IV Infusion Set - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0314,444,20,192.5,2028-04-10
+IV Infusion Set - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0315,451,25,196.25,2028-04-11
+Scalpel Blade - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0316,458,10,200.0,2028-04-12
+Scalpel Blade - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0317,465,15,203.75,2028-04-13
+Scalpel Blade - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0318,472,20,207.5,2028-04-14
+Scalpel Blade - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0319,479,25,211.25,2028-04-15
+Scalpel Blade - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0320,486,10,215.0,2028-04-16
+Surgical Blade - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0321,493,15,218.75,2028-04-17
+Surgical Blade - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0322,500,20,222.5,2028-04-18
+Surgical Blade - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0323,56,25,226.25,2028-04-19
+Surgical Blade - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0324,63,10,230.0,2028-04-20
+Surgical Blade - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0325,70,15,233.75,2028-04-21
+Suture Material - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0326,77,20,237.5,2028-04-22
+Suture Material - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0327,84,25,241.25,2028-04-23
+Suture Material - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0328,91,10,245.0,2028-04-24
+Suture Material - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0329,98,15,248.75,2028-04-25
+Suture Material - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0330,105,20,252.5,2028-04-26
+Surgical Gloves - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0331,112,25,256.25,2028-04-27
+Surgical Gloves - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0332,119,10,260.0,2028-04-28
+Surgical Gloves - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0333,126,15,263.75,2028-04-29
+Surgical Gloves - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0334,133,20,267.5,2028-04-30
+Surgical Gloves - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0335,140,25,271.25,2028-05-01
+Urine Bag - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0336,147,10,275.0,2028-05-02
+Urine Bag - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0337,154,15,278.75,2028-05-03
+Urine Bag - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0338,161,20,282.5,2028-05-04
+Urine Bag - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0339,168,25,286.25,2028-05-05
+Urine Bag - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0340,175,10,290.0,2028-05-06
+Catheter - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0341,182,15,293.75,2028-05-07
+Catheter - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0342,189,20,297.5,2028-05-08
+Catheter - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0343,196,25,301.25,2028-05-09
+Catheter - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0344,203,10,305.0,2028-05-10
+Catheter - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0345,210,15,308.75,2028-05-11
+Needle - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0346,217,20,312.5,2028-05-12
+Needle - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0347,224,25,316.25,2028-05-13
+Needle - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0348,231,10,320.0,2028-05-14
+Needle - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0349,238,15,323.75,2028-05-15
+Needle - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0350,245,20,327.5,2028-05-16
+Specimen Container - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0351,252,25,331.25,2028-05-17
+Specimen Container - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0352,259,10,335.0,2028-05-18
+Specimen Container - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0353,266,15,338.75,2028-05-19
+Specimen Container - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0354,273,20,342.5,2028-05-20
+Specimen Container - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0355,280,25,346.25,2028-05-21
+Suction Tube - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0356,287,10,350.0,2028-05-22
+Suction Tube - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0357,294,15,353.75,2028-05-23
+Suction Tube - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0358,301,20,357.5,2028-05-24
+Suction Tube - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0359,308,25,361.25,2028-05-25
+Suction Tube - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0360,315,10,365.0,2028-05-26
+Feeding Tube - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0361,322,15,368.75,2028-05-27
+Feeding Tube - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0362,329,20,372.5,2028-05-28
+Feeding Tube - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0363,336,25,376.25,2028-05-29
+Feeding Tube - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0364,343,10,380.0,2028-05-30
+Feeding Tube - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0365,350,15,383.75,2028-05-31
+Oxygen Mask - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0366,357,20,387.5,2028-06-01
+Oxygen Mask - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0367,364,25,391.25,2028-06-02
+Oxygen Mask - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0368,371,10,395.0,2028-06-03
+Oxygen Mask - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0369,378,15,398.75,2028-06-04
+Oxygen Mask - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0370,385,20,402.5,2028-06-05
+Nebulizer Mask - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0371,392,25,406.25,2028-06-06
+Nebulizer Mask - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0372,399,10,410.0,2028-06-07
+Nebulizer Mask - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0373,406,15,413.75,2028-06-08
+Nebulizer Mask - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0374,413,20,417.5,2028-06-09
+Nebulizer Mask - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0375,420,25,421.25,2028-06-10
+IV Extension Tube - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0376,427,10,425.0,2028-06-11
+IV Extension Tube - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0377,434,15,428.75,2028-06-12
+IV Extension Tube - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0378,441,20,432.5,2028-06-13
+IV Extension Tube - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0379,448,25,436.25,2028-06-14
+IV Extension Tube - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0380,455,10,440.0,2028-06-15
+Blood Collection Tube - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0381,462,15,443.75,2028-06-16
+Blood Collection Tube - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0382,469,20,447.5,2028-06-17
+Blood Collection Tube - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0383,476,25,451.25,2028-06-18
+Blood Collection Tube - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0384,483,10,455.0,2028-06-19
+Blood Collection Tube - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0385,490,15,458.75,2028-06-20
+Disposable Surgical Drape - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0386,497,20,462.5,2028-06-21
+Disposable Surgical Drape - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0387,53,25,466.25,2028-06-22
+Disposable Surgical Drape - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0388,60,10,470.0,2028-06-23
+Disposable Surgical Drape - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0389,67,15,473.75,2028-06-24
+Disposable Surgical Drape - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0390,74,20,477.5,2028-06-25
+Surgical Sponge - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0391,81,25,481.25,2028-06-26
+Surgical Sponge - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0392,88,10,485.0,2028-06-27
+Surgical Sponge - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0393,95,15,488.75,2028-06-28
+Surgical Sponge - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0394,102,20,492.5,2028-06-29
+Surgical Sponge - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0395,109,25,496.25,2028-06-30
+Sterile Water - Pack of 10,Surgical Supplies,MEDSTOCK-DEMO-0396,116,10,5.0,2028-07-01
+Sterile Water - Pack of 15,Surgical Supplies,MEDSTOCK-DEMO-0397,123,15,8.75,2028-07-02
+Sterile Water - Pack of 20,Surgical Supplies,MEDSTOCK-DEMO-0398,130,20,12.5,2028-07-03
+Sterile Water - Pack of 30,Surgical Supplies,MEDSTOCK-DEMO-0399,137,25,16.25,2028-07-04
+Sterile Water - Pack of 50,Surgical Supplies,MEDSTOCK-DEMO-0400,144,10,20.0,2028-07-05
+Pregnancy Test Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0401,151,15,23.75,2028-07-06
+Pregnancy Test Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0402,158,20,27.5,2028-07-07
+Pregnancy Test Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0403,165,25,31.25,2028-07-08
+Pregnancy Test Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0404,172,10,35.0,2028-07-09
+Pregnancy Test Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0405,179,15,38.75,2028-07-10
+Blood Glucose Test Strips - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0406,186,20,42.5,2028-07-11
+Blood Glucose Test Strips - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0407,193,25,46.25,2028-07-12
+Blood Glucose Test Strips - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0408,200,10,50.0,2028-07-13
+Blood Glucose Test Strips - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0409,207,15,53.75,2028-07-14
+Blood Glucose Test Strips - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0410,214,20,57.5,2028-07-15
+Blood Lancets - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0411,221,25,61.25,2028-07-16
+Blood Lancets - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0412,228,10,65.0,2028-07-17
+Blood Lancets - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0413,235,15,68.75,2028-07-18
+Blood Lancets - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0414,242,20,72.5,2028-07-19
+Blood Lancets - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0415,249,25,76.25,2028-07-20
+Urine Test Strips - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0416,256,10,80.0,2028-07-21
+Urine Test Strips - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0417,263,15,83.75,2028-07-22
+Urine Test Strips - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0418,270,20,87.5,2028-07-23
+Urine Test Strips - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0419,277,25,91.25,2028-07-24
+Urine Test Strips - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0420,284,10,95.0,2028-07-25
+Thermometer - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0421,291,15,98.75,2028-07-26
+Thermometer - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0422,298,20,102.5,2028-07-27
+Thermometer - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0423,305,25,106.25,2028-07-28
+Thermometer - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0424,312,10,110.0,2028-07-29
+Thermometer - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0425,319,15,113.75,2028-07-30
+Pulse Oximeter - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0426,326,20,117.5,2028-07-31
+Pulse Oximeter - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0427,333,25,121.25,2028-08-01
+Pulse Oximeter - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0428,340,10,125.0,2028-08-02
+Pulse Oximeter - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0429,347,15,128.75,2028-08-03
+Pulse Oximeter - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0430,354,20,132.5,2028-08-04
+BP Monitor - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0431,361,25,136.25,2028-08-05
+BP Monitor - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0432,368,10,140.0,2028-08-06
+BP Monitor - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0433,375,15,143.75,2028-08-07
+BP Monitor - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0434,382,20,147.5,2028-08-08
+BP Monitor - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0435,389,25,151.25,2028-08-09
+Glucose Meter - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0436,396,10,155.0,2028-08-10
+Glucose Meter - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0437,403,15,158.75,2028-08-11
+Glucose Meter - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0438,410,20,162.5,2028-08-12
+Glucose Meter - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0439,417,25,166.25,2028-08-13
+Glucose Meter - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0440,424,10,170.0,2028-08-14
+Cholesterol Test Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0441,431,15,173.75,2028-08-15
+Cholesterol Test Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0442,438,20,177.5,2028-08-16
+Cholesterol Test Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0443,445,25,181.25,2028-08-17
+Cholesterol Test Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0444,452,10,185.0,2028-08-18
+Cholesterol Test Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0445,459,15,188.75,2028-08-19
+Hemoglobin Test Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0446,466,20,192.5,2028-08-20
+Hemoglobin Test Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0447,473,25,196.25,2028-08-21
+Hemoglobin Test Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0448,480,10,200.0,2028-08-22
+Hemoglobin Test Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0449,487,15,203.75,2028-08-23
+Hemoglobin Test Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0450,494,20,207.5,2028-08-24
+COVID Antigen Test Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0451,50,25,211.25,2028-08-25
+COVID Antigen Test Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0452,57,10,215.0,2028-08-26
+COVID Antigen Test Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0453,64,15,218.75,2028-08-27
+COVID Antigen Test Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0454,71,20,222.5,2028-08-28
+COVID Antigen Test Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0455,78,25,226.25,2028-08-29
+Malaria Test Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0456,85,10,230.0,2028-08-30
+Malaria Test Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0457,92,15,233.75,2028-08-31
+Malaria Test Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0458,99,20,237.5,2028-09-01
+Malaria Test Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0459,106,25,241.25,2028-09-02
+Malaria Test Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0460,113,10,245.0,2028-09-03
+Dengue Test Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0461,120,15,248.75,2028-09-04
+Dengue Test Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0462,127,20,252.5,2028-09-05
+Dengue Test Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0463,134,25,256.25,2028-09-06
+Dengue Test Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0464,141,10,260.0,2028-09-07
+Dengue Test Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0465,148,15,263.75,2028-09-08
+Strep Test Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0466,155,20,267.5,2028-09-09
+Strep Test Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0467,162,25,271.25,2028-09-10
+Strep Test Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0468,169,10,275.0,2028-09-11
+Strep Test Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0469,176,15,278.75,2028-09-12
+Strep Test Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0470,183,20,282.5,2028-09-13
+Diagnostic Swab Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0471,190,25,286.25,2028-09-14
+Diagnostic Swab Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0472,197,10,290.0,2028-09-15
+Diagnostic Swab Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0473,204,15,293.75,2028-09-16
+Diagnostic Swab Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0474,211,20,297.5,2028-09-17
+Diagnostic Swab Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0475,218,25,301.25,2028-09-18
+Sample Collection Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0476,225,10,305.0,2028-09-19
+Sample Collection Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0477,232,15,308.75,2028-09-20
+Sample Collection Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0478,239,20,312.5,2028-09-21
+Sample Collection Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0479,246,25,316.25,2028-09-22
+Sample Collection Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0480,253,10,320.0,2028-09-23
+Digital Thermometer - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0481,260,15,323.75,2028-09-24
+Digital Thermometer - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0482,267,20,327.5,2028-09-25
+Digital Thermometer - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0483,274,25,331.25,2028-09-26
+Digital Thermometer - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0484,281,10,335.0,2028-09-27
+Digital Thermometer - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0485,288,15,338.75,2028-09-28
+Nebulizer Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0486,295,20,342.5,2028-09-29
+Nebulizer Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0487,302,25,346.25,2028-09-30
+Nebulizer Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0488,309,10,350.0,2028-10-01
+Nebulizer Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0489,316,15,353.75,2028-10-02
+Nebulizer Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0490,323,20,357.5,2028-10-03
+First Response Test Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0491,330,25,361.25,2028-10-04
+First Response Test Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0492,337,10,365.0,2028-10-05
+First Response Test Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0493,344,15,368.75,2028-10-06
+First Response Test Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0494,351,20,372.5,2028-10-07
+First Response Test Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0495,358,25,376.25,2028-10-08
+Rapid Diagnostic Kit - Pack of 10,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0496,365,10,380.0,2028-10-09
+Rapid Diagnostic Kit - Pack of 15,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0497,372,15,383.75,2028-10-10
+Rapid Diagnostic Kit - Pack of 20,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0498,379,20,387.5,2028-10-11
+Rapid Diagnostic Kit - Pack of 30,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0499,386,25,391.25,2028-10-12
+Rapid Diagnostic Kit - Pack of 50,Diagnostic and Pharmacy Products,MEDSTOCK-DEMO-0500,393,10,395.0,2028-10-13

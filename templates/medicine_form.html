@@ -1,38 +1,62 @@
-
 {% extends "base.html" %}
 
-{% block title %}{{ 'Edit' if medicine else 'Add' }} Medicine | MedStock{% endblock %}
+{% block title %}{{ 'Edit' if medicine else 'Add' }} Product | MedStock{% endblock %}
 
 {% block content %}
 <div class="row justify-content-center">
     <div class="col-md-7">
         <div class="card shadow-sm">
             <div class="card-body p-4">
-                <h2 class="mb-4">
-                    {{ 'Edit Medicine' if medicine else 'Add New Medicine' }}
+
+                <h2 class="mb-2">
+                    {{ 'Edit Product' if medicine else 'Add New Product' }}
                 </h2>
 
+                <p class="text-muted mb-4">
+                    Manage medicines, pharmacy products and healthcare supplies.
+                </p>
+
                 <form method="POST">
+
                     <div class="mb-3">
-                        <label class="form-label">Medicine Name</label>
+                        <label class="form-label">Product Name</label>
                         <input type="text" name="name" class="form-control"
+                               placeholder="Example: Paracetamol, Surgical Gloves"
                                value="{{ medicine.name if medicine else '' }}" required>
                     </div>
 
                     <div class="mb-3">
-                        <label class="form-label">Category</label>
+                        <label class="form-label">Product Category</label>
                         <input type="text" name="category" class="form-control"
+                               list="productCategories"
+                               placeholder="Select or enter a category"
                                value="{{ medicine.category if medicine else '' }}" required>
+
+                        <datalist id="productCategories">
+                            <option value="Tablets and Capsules">
+                            <option value="Syrups">
+                            <option value="Injections">
+                            <option value="First Aid Supplies">
+                            <option value="PPE">
+                            <option value="Surgical Supplies">
+                            <option value="Diagnostic Kits">
+                            <option value="Medical Equipment">
+                            <option value="Other Pharmacy Products">
+                        </datalist>
+
+                        <small class="text-muted">
+                            You can also enter your own category.
+                        </small>
                     </div>
 
                     <div class="mb-3">
-                        <label class="form-label">Batch Number</label>
+                        <label class="form-label">Batch Number / Product Code</label>
                         <input type="text" name="batch_number" class="form-control"
                                value="{{ medicine.batch_number if medicine else '' }}" required>
                     </div>
 
                     <div class="mb-3">
-                        <label class="form-label">Quantity</label>
+                        <label class="form-label">Available Quantity</label>
                         <input type="number" name="quantity" min="0" class="form-control"
                                value="{{ medicine.quantity if medicine else 0 }}" required>
                     </div>
@@ -44,7 +68,7 @@
                     </div>
 
                     <div class="mb-3">
-                        <label class="form-label">Price (₹)</label>
+                        <label class="form-label">Unit Price (₹)</label>
                         <input type="number" name="price" min="0" step="0.01"
                                class="form-control"
                                value="{{ medicine.price if medicine else 0 }}" required>
@@ -55,13 +79,18 @@
                         <input type="date" name="expiry_date" class="form-control"
                                value="{{ medicine.expiry_date.isoformat() if medicine else '' }}"
                                required>
+                        <small class="text-muted">
+                            Enter the manufacturer's expiry date.
+                        </small>
                     </div>
 
                     <button type="submit" class="btn btn-primary">
-                        Save Medicine
+                        {{ 'Update Product' if medicine else 'Add Product' }}
                     </button>
+
                     <a href="{{ url_for('medicines') }}"
                        class="btn btn-outline-secondary">Cancel</a>
+
                 </form>
             </div>
         </div>

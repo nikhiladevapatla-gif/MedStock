@@ -1,0 +1,233 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container-fluid py-4">
+
+    <div class="mb-4">
+        <h2>Intelligent Redistribution Advisor</h2>
+        <p class="text-muted">
+            Analyze simulated pharmacy inventory and identify
+            safe stock transfer opportunities.
+        </p>
+    </div>
+
+    <div class="alert alert-info">
+        <strong>Simulation mode:</strong>
+        This tool provides recommendations only.
+        It does not modify actual inventory or perform real transfers.
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">
+            <h5 class="mb-0">Redistribution Analysis</h5>
+        </div>
+
+        <div class="card-body">
+
+            <form method="POST">
+
+                <div class="mb-4">
+                    <label class="form-label">
+                        Select Product
+                    </label>
+
+                    <select
+                        name="medicine_id"
+                        class="form-select"
+                        required
+                    >
+                        <option value="">Choose a product</option>
+
+                        {% for medicine in medicines %}
+                        <option
+                            value="{{ medicine.id }}"
+                            {% if selected_medicine and selected_medicine.id == medicine.id %}
+                                selected
+                            {% endif %}
+                        >
+                            {{ medicine.name }} — {{ medicine.batch_number }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <h6 class="mb-3">Simulated Pharmacy Locations</h6>
+
+                <div class="row g-3">
+
+                    {% for number in range(1, 4) %}
+                    <div class="col-md-4">
+                        <div class="border rounded p-3 h-100">
+
+                            <h6>Location {{ number }}</h6>
+
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    Pharmacy Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    name="location_{{ number }}_name"
+                                    class="form-control"
+                                    placeholder="e.g. Pharmacy {{ number }}"
+                                    value="{{ request.form.get('location_' ~ number ~ '_name', '') }}"
+                                    required
+                                >
+                            </div>
+
+                            <div>
+                                <label class="form-label">
+                                    Available Stock
+                                </label>
+
+                                <input
+                                    type="number"
+                                    name="location_{{ number }}_quantity"
+                                    class="form-control"
+                                    min="0"
+                                    value="{{ request.form.get('location_' ~ number ~ '_quantity', '') }}"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+                    </div>
+                    {% endfor %}
+
+                </div>
+
+                <div class="mt-4">
+                    <button
+                        type="submit"
+                        class="btn btn-primary"
+                    >
+                        Analyze Redistribution
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+    {% if result %}
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">
+            <h5 class="mb-0">Redistribution Result</h5>
+        </div>
+
+        <div class="card-body">
+
+            <h4 class="mb-3">
+                {% if result.status == "TRANSFER RECOMMENDED" %}
+                    <span class="text-success">
+                        {{ result.status }}
+                    </span>
+                {% else %}
+                    <span class="text-warning">
+                        {{ result.status }}
+                    </span>
+                {% endif %}
+            </h4>
+
+            <p>{{ result.reason }}</p>
+
+            <p class="text-muted small">
+                Forecast source: {{ result.forecast_source }}
+            </p>
+
+            <hr>
+
+            <h6>Location-wise Stock Analysis</h6>
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover">
+
+                    <thead>
+                        <tr>
+                            <th>Location</th>
+                            <th>Current Stock</th>
+                            <th>Estimated 15-Day Demand</th>
+                            <th>Safety Stock</th>
+                            <th>Surplus</th>
+                            <th>Shortage</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for location in result.location_analysis %}
+                        <tr>
+                            <td>{{ location.location }}</td>
+                            <td>{{ location.current_stock }}</td>
+                            <td>{{ location.estimated_15_day_demand }}</td>
+                            <td>{{ location.safety_stock }}</td>
+                            <td class="text-success">
+                                {{ location.surplus }}
+                            </td>
+                            <td class="text-danger">
+                                {{ location.shortage }}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+
+                </table>
+            </div>
+
+            <hr>
+
+            <h6>Transfer Recommendations</h6>
+
+            {% if result.recommendations %}
+
+            <div class="table-responsive">
+                <table class="table table-bordered">
+
+                    <thead>
+                        <tr>
+                            <th>From</th>
+                            <th>To</th>
+                            <th>Suggested Quantity</th>
+                            <th>Reason</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for recommendation in result.recommendations %}
+                        <tr>
+                            <td>{{ recommendation.from }}</td>
+                            <td>{{ recommendation.to }}</td>
+                            <td>
+                                <strong>
+                                    {{ recommendation.quantity }}
+                                </strong>
+                            </td>
+                            <td>{{ recommendation.reason }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+
+                </table>
+            </div>
+
+            {% else %}
+
+            <div class="alert alert-warning mb-0">
+                No safe stock transfer is recommended
+                for the selected locations.
+            </div>
+
+            {% endif %}
+
+        </div>
+    </div>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}
